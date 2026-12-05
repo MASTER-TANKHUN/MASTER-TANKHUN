@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+# one redraw at a time, so two runs never race to push
+concurrency:
+  group: telemetry
+  cancel-in-progress: false
+
 jobs:
   redraw:
     runs-on: ubuntu-latest
@@ -29,5 +34,6 @@ jobs:
           git add assets/telemetry.svg
           if ! git diff --cached --quiet; then
             git commit -m "Redraw telemetry"
+            git pull --rebase origin main
             git push
           fi
