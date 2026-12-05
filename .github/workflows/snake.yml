@@ -1,0 +1,28 @@
+name: Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Colours follow the terminal palette of the sheets in assets/.
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-paper.svg?color_snake=#0B7A3B&color_dots=#EBEFEB,#C3E6CB,#7FCB93,#3FA563,#0B7A3B
+            dist/snake-ink.svg?color_snake=#4AF08A&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

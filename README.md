@@ -1,80 +1,66 @@
-<h1 align="center">Hey 👋What's Up? <br>   <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Flag_of_Thailand_%28non-standard_colours%29.svg/960px-Flag_of_Thailand_%28non-standard_colours%29.svg.png" height="20" alt="thai flag"  />  It's me Master T <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Flag_of_Thailand_%28non-standard_colours%29.svg/960px-Flag_of_Thailand_%28non-standard_colours%29.svg.png" height="20" alt="thai flag"  /> </h1>
+<!--
+  The sheets in assets/ are generated, do not edit them by hand:
+    python scripts/build_assets.py   static sheets (needs fonttools and the fonts listed in that file)
+    python scripts/telemetry.py      stats sheet, redrawn daily by .github/workflows/telemetry.yml
+-->
 
-###
+<a href="https://github.com/MASTER-TANKHUN"><img src="assets/hero.svg" width="100%" alt="Terminal session. whoami: MASTER T, a builder in Thailand. I build things that think, move and render. Lately: a 676M-parameter language model pretrained from scratch on Thai, English and code; flight software for a one-wheel CubeSat, 3rd at the national final; a route planner for concrete trucks that won its hackathon's high-school division. jobs: Kibo-RPC 7th (JAXA) running, SIIT Hackathon 2026 waiting for results. Then a tail -f replay of the SunSeek turntable run: +30, -30 and 0 degrees, each held within 1 degree."></a>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=django" height="60" alt="django logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=opencv" height="60" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="60" alt="html logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="js logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="60" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=php" height="60" alt="php logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="60" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="60" alt="cpp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/claude-color.png" height="45" alt="claude logo"  />
-  <img width="12" />
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ChatGPT-Logo.svg/1280px-ChatGPT-Logo.svg.png?utm_source=th.wikipedia.org&utm_campaign=index&utm_content=thumbnail" height="45" alt="chatgpt logo"  />
-  <img width="12" />
-  <img src="https://brandlogos.net/wp-content/uploads/2025/03/gemini_icon-logo_brandlogos.net_aacx5.png" height="50" alt="gemini logo"  />
-  <img width="12" />
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Qwen_logo.svg/3840px-Qwen_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="50" alt="qwen logo"  />
-  <img width="12" />
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Z.ai_%28company_logo%29.svg/3840px-Z.ai_%28company_logo%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="50" alt="z logo"  />
-  <img width="12" />
-  <img src="https://zonalogo.com/assets/moonshot-ai-logo-png-svg.webp?asset=2568" height="50" alt="moonshot logo"  />
-  <img width="12" />
-  <img src="https://svgstack.com/media/img/deepseek-logo-TrLl386065.webp" height="50" alt="deepseek logo"  />
-  <img width="12" />
-  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/grok-ai-icon.png" height="50" alt="grok logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gcp" height="60" alt="google cloud logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cloudflare" height="60" alt="cloudflare logo"  />
-  <img width="12" />
-  <img src="https://static.vecteezy.com/system/resources/previews/072/678/006/non_2x/firebase-logo-icon-free-png.png" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pycharm" height="60" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="60" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="60" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gmail" height="60" alt="gmail logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sketchup" height="60" alt="sketchup logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=unity" height="60" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=unreal" height="60" alt="unreal logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="60" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=visualstudio" height="60" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://www.edigitalagency.com.au/wp-content/uploads/Canva-logo-PNG-large-size.png" height="45" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Arduino_IDE_logo.svg/960px-Arduino_IDE_logo.svg.png?_=20230510165732" height="45" alt="arduino logo"  />
-  <img width="12" />
-</div>
+<p align="center">
+  <a href="#stack"><b>Stack</b></a> &nbsp;·&nbsp;
+  <a href="#builds"><b>Builds</b></a> &nbsp;·&nbsp;
+  <a href="#record"><b>Record</b></a> &nbsp;·&nbsp;
+  <a href="#telemetry"><b>Telemetry</b></a>
+</p>
 
-###
+<a name="stack"></a>
+<img src="assets/stack.svg" width="100%" alt="Stack. Languages: Python, TypeScript, JavaScript, C++, C, Rust, Java, Kotlin, C#, Luau, PHP, SQL, Bash, PowerShell, HTML/CSS. Web and motion: React, Next.js, Astro, Vite, Tailwind, Bootstrap, Three.js, GSAP, Framer Motion, Lenis, Remotion, Expo / React Native. Backend and data: Node.js, Express, FastAPI, Django, Supabase, PostgreSQL, SQLite, Redis, BullMQ, Firebase, Stripe, Zod. AI and ML: PyTorch, Transformers, Tokenizers, CUDA, Triton, ONNX, OpenCV, YOLO, MediaPipe, scikit-learn, NumPy, pandas, Ollama. AI platforms: Hugging Face, Kaggle, Google Colab, LM Studio, arXiv, Roboflow. Robots and hardware: ESP32-S3, ESP32-CAM, Arduino, ROS, BLE, reaction-wheel attitude control, Int-Ball2. 3D, games and video: Blender, Unity, Unreal Engine, Roblox Studio, SketchUp, OpenGL, FFmpeg. Ship and test: Docker, GitHub Actions, Vercel, Cloudflare, AWS, Google Cloud, Playwright, Vitest, Jest, Puppeteer. Operating systems: Windows, Linux, Ubuntu, WSL, Arch Linux, Debian, Kali Linux, Parrot OS, Raspberry Pi OS. Tools: VS Code, Visual Studio, PyCharm, Android Studio, Git, GitHub, Gmail, Canva. Security: CTF, Argon2id, TOTP MFA, CSRF, rate limiting, Row Level Security. AI co-pilots: Claude, ChatGPT, Gemini, Qwen, DeepSeek, Kimi, GLM, Grok, Codex, Antigravity, Manus, Perplexity, Llama, Mistral, Gemma, SmolLM, Ollama, Groq, Ornith 1.5.">
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-</div>
+<a name="builds"></a>
+<img src="assets/builds.svg" width="100%" alt="ls ~/builds: sunseek-cubesat, project-qode, ui-ux-award, secureauth. Click a build to open its repo.">
+
+<a href="https://github.com/MASTER-TANKHUN/NasaNaPakSoi-TYSC"><img src="assets/build-sunseek.svg" width="100%" alt="sunseek-cubesat: firmware, simulator and ground station for a one-wheel CubeSat, 3rd of about 90 teams at the TYSC 2026 national final. Pointing held within 1 degree on the real board; 237 host and 308 web tests; about 360,000 simulated missions."></a>
+<a href="https://github.com/MASTER-TANKHUN/Project-Qode"><img src="assets/build-qode.svg" width="100%" alt="project-qode: recurrent-depth code language models around 500M parameters, judged by running the code they write. Week-0 recipe d1024 / L28 at 4,096 context, about 7,069 tokens per second in about 5.88 GiB of VRAM."></a>
+<a href="https://github.com/MASTER-TANKHUN/ui-ux-award"><img src="assets/build-uiux.svg" width="100%" alt="ui-ux-award: an agent skill that builds award-level sites in plain HTML, CSS and JS, distilled from 51 sites I built, with 11 art directions and a remove-only pass that strips AI habits."></a>
+<a href="https://github.com/MASTER-TANKHUN/SecureAuth"><img src="assets/build-secureauth.svg" width="100%" alt="secureauth: login system with Argon2id, TOTP two-factor with backup codes, CSRF protection and refresh-token rotation. Lockout after 5 failed logins, last 5 passwords cannot be reused, audit log on BullMQ and Redis."></a>
+
+<details>
+<summary><b>Early sketches</b>: 30+ small Python and JavaScript projects</summary>
+<br>
+
+| Python | JavaScript | Web |
+|---|---|---|
+| [Text-Summarization](https://github.com/MASTER-TANKHUN/Text-Summarization) | [QR_MASTER](https://github.com/MASTER-TANKHUN/QR_MASTER) | [Login_page_all_style](https://github.com/MASTER-TANKHUN/Login_page_all_style) |
+| [Chat_bot](https://github.com/MASTER-TANKHUN/Chat_bot) | [Typing-Speed-Test](https://github.com/MASTER-TANKHUN/Typing-Speed-Test) | [Scientific_Unit_Converter](https://github.com/MASTER-TANKHUN/Scientific_Unit_Converter) |
+| [budget_tracker](https://github.com/MASTER-TANKHUN/budget_tracker) | [quick_math](https://github.com/MASTER-TANKHUN/quick_math) | [Tdee-calculator](https://github.com/MASTER-TANKHUN/Tdee-calculator) |
+| [rock_paper_scissors_game](https://github.com/MASTER-TANKHUN/rock_paper_scissors_game) | [Image_Compressor](https://github.com/MASTER-TANKHUN/Image_Compressor) | [Learn_Python-_Zero_to_Beginner](https://github.com/MASTER-TANKHUN/Learn_Python-_Zero_to_Beginner) |
+| [Calculator](https://github.com/MASTER-TANKHUN/Calculator) | [3D-Solar-System-Simulator](https://github.com/MASTER-TANKHUN/3D-Solar-System-Simulator) | [high-school-math-lesson](https://github.com/MASTER-TANKHUN/high-school-math-lesson) |
+| [Multiplication-Table](https://github.com/MASTER-TANKHUN/Multiplication-Table) | [color_picker](https://github.com/MASTER-TANKHUN/color_picker) | [GitHub-Profile-Finder](https://github.com/MASTER-TANKHUN/GitHub-Profile-Finder) |
+| [login_page_django_backend](https://github.com/MASTER-TANKHUN/login_page_django_backend) | [Reaction_time_test](https://github.com/MASTER-TANKHUN/Reaction_time_test) | [Flash_Card](https://github.com/MASTER-TANKHUN/Flash_Card) |
+
+</details>
+
+<a name="record"></a>
+<img src="assets/record.svg" width="100%" alt="Record, announced results only. Live: Kibo-RPC 7th (JAXA), in progress; SIIT Hackathon 2026, awaiting results. S-tier: winner, AI Hackathon Route Optimization 2026, high-school division; 2nd runner-up, Thailand Young Satellite Challenge 2026 national final, 3rd of about 90 teams; High Distinction, NCSS Challenge 2024 Advanced. A-tier: two golds at the 73rd Student Arts and Crafts Festival (robot and web applications); silver and 8th of 515 at CHANGE Innovation Awards 2026; medal at Thailand Cyber Top Talent 2026; top 10 of 60+ at the AWS PartyRock challenge; finalist at the MUICT-AST Roblox competition.">
+
+<a name="telemetry"></a>
+<img src="assets/telemetry.svg" width="100%" alt="Telemetry: contributions, streaks, repositories, stars and languages from the GitHub API, redrawn daily.">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MASTER-TANKHUN/MASTER-TANKHUN/output/snake-ink.svg">
+  <img src="https://raw.githubusercontent.com/MASTER-TANKHUN/MASTER-TANKHUN/output/snake-paper.svg" width="100%" alt="A snake eating this year's contribution graph.">
+</picture>
+
+<details>
+<summary>don't open this</summary>
+<br>
+
+$$e^{i\pi} + 1 = 0$$
+
+You found the back room. Euler's identity lives here. Now go push a commit.
+
+</details>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for reading. Built in Thailand, 2026.">
+
+<p align="right"><img src="https://komarev.com/ghpvc/?username=MASTER-TANKHUN&label=views&color=0b7a3b&style=flat-square" alt="profile views"></p>
