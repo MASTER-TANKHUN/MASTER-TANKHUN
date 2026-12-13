@@ -151,7 +151,7 @@ LOG = [(0.0, "+30°", "slewing"), (6.3, "+30°", "HELD"), (8.3, "-30°", "slewin
        (12.3, "  0°", "slewing"), (15.0, "  0°", "HELD")]
 HERO_ALT = ("Terminal session. echo $GREETING: sawasdee krub. whoami: MASTER T, builder in Thailand, UTC+07:00. "
             "I build things that think, move and render. Lately: " + "; ".join(t for _, t in LATELY) +
-            ". jobs: Kibo-RPC 7th (JAXA) running, SIIT Hackathon 2026 waiting for results. "
+            ". jobs: Kibo-RPC 7th (JAXA) running, SIIT Hackathon 2026 done: finalist, full marks on the live camera test. "
             "tail -f of the SunSeek turntable run: +30, -30 and 0 degrees, each held within 1 degree, "
             "settling in 6.3, 2.0 and 2.7 seconds.")
 
@@ -205,8 +205,8 @@ def hero():
     s.run(X, y, [("[1]+  ", "dim", "m"), ("Running ", "g", "mb"), ("  kibo-rpc-7th          ", "fg", "m"),
                  ("# JAXA, in progress", "dim", "m")], S, delay=t + 0.1)
     y += LH
-    s.run(X, y, [("[2]-  ", "dim", "m"), ("Waiting ", "a", "mb"), ("  siit-hackathon-2026   ", "fg", "m"),
-                 ("# results not announced", "dim", "m")], S, delay=t + 0.2)
+    s.run(X, y, [("[2]-  ", "dim", "m"), ("Done    ", "a", "mb"), ("  siit-hackathon-2026   ", "fg", "m"),
+                 ("# finalist · live camera test 40/40", "dim", "m")], S, delay=t + 0.2)
     t += 0.6
     y += LH + 22
     t, _ = prompt(s, X, y, "tail -f sunseek/board-run.log", S, t)
@@ -371,7 +371,6 @@ def build(b):
 
 RECORD = [
     ("live", "running", "Kibo-RPC 7th", "Kibo Robot Programming Challenge · JAXA", "2026"),
-    ("live", "waiting", "SIIT Hackathon 2026", "results not announced yet", "2026"),
     ("S", "winner", "AI Hackathon Route Optimization 2026",
      "“AI for Green Logistics”, high-school division · Bangkok University Engineering × SCG CPAC · "
      "our CVRP solver matched the best-known result on 3 of 3 online instances", "2026"),
@@ -380,6 +379,11 @@ RECORD = [
      "team นาซ่าหน้าปากซอย", "2026"),
     ("S", "high distinction", "NCSS Challenge 2024, Advanced",
      "international Python contest · Grok Academy with the University of Sydney", "2024"),
+    ("A", "finalist · 40/40", "SIIT Hackathon 2026",
+     "SIITec × KMITL · PCB inspection with OWLv2 + OpenCV only · round 1: #1 on the hidden test of 213 teams · "
+     "finals: full marks on the live camera test · factory-style AOI with golden boards and a lean set of tricks "
+     "(paper-border white balance, per-region colour-cast fix): reliable, but not novel enough for the top 3 · "
+     "team อะไรนะ", "2026"),
     ("A", "gold ×2", "73rd Student Arts and Crafts Festival",
      "intermediate robot, grades 10–12, regional round: gold · web applications, grades 10–12: gold, "
      "2nd runner-up", "2025"),

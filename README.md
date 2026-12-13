@@ -4,7 +4,7 @@
     python scripts/telemetry.py      stats sheet, redrawn daily by .github/workflows/telemetry.yml
 -->
 
-<a href="https://github.com/MASTER-TANKHUN"><img src="assets/hero.svg" width="100%" alt="Terminal session. whoami: MASTER T, a builder in Thailand. I build things that think, move and render. Lately: a 676M-parameter language model pretrained from scratch on Thai, English and code; flight software for a one-wheel CubeSat, 3rd at the national final; a route planner for concrete trucks that won its hackathon's high-school division. jobs: Kibo-RPC 7th (JAXA) running, SIIT Hackathon 2026 waiting for results. Then a tail -f replay of the SunSeek turntable run: +30, -30 and 0 degrees, each held within 1 degree."></a>
+<a href="https://github.com/MASTER-TANKHUN"><img src="assets/hero.svg" width="100%" alt="Terminal session. whoami: MASTER T, a builder in Thailand. I build things that think, move and render. Lately: a 676M-parameter language model pretrained from scratch on Thai, English and code; flight software for a one-wheel CubeSat, 3rd at the national final; a route planner for concrete trucks that won its hackathon's high-school division. jobs: Kibo-RPC 7th (JAXA) running, SIIT Hackathon 2026 done: finalist, full marks on the live camera test. Then a tail -f replay of the SunSeek turntable run: +30, -30 and 0 degrees, each held within 1 degree."></a>
 
 <p align="center">
   <a href="#stack"><b>Stack</b></a> &nbsp;·&nbsp;
@@ -41,7 +41,7 @@
 </details>
 
 <a name="record"></a>
-<img src="assets/record.svg" width="100%" alt="Record, announced results only. Live: Kibo-RPC 7th (JAXA), in progress; SIIT Hackathon 2026, awaiting results. S-tier: winner, AI Hackathon Route Optimization 2026, high-school division; 2nd runner-up, Thailand Young Satellite Challenge 2026 national final, 3rd of about 90 teams; High Distinction, NCSS Challenge 2024 Advanced. A-tier: two golds at the 73rd Student Arts and Crafts Festival (robot and web applications); silver and 8th of 515 at CHANGE Innovation Awards 2026; medal at Thailand Cyber Top Talent 2026; top 10 of 60+ at the AWS PartyRock challenge; finalist at the MUICT-AST Roblox competition.">
+<img src="assets/record.svg" width="100%" alt="Record, announced results only. Live: Kibo-RPC 7th (JAXA), in progress. S-tier: winner, AI Hackathon Route Optimization 2026, high-school division; 2nd runner-up, Thailand Young Satellite Challenge 2026 national final, 3rd of about 90 teams; High Distinction, NCSS Challenge 2024 Advanced. A-tier: finalist at SIIT Hackathon 2026, #1 on the round-1 hidden test of 213 teams and full marks on the finals' live camera test; two golds at the 73rd Student Arts and Crafts Festival (robot and web applications); silver and 8th of 515 at CHANGE Innovation Awards 2026; medal at Thailand Cyber Top Talent 2026; top 10 of 60+ at the AWS PartyRock challenge; finalist at the MUICT-AST Roblox competition.">
 
 <a name="telemetry"></a>
 <img src="assets/telemetry.svg" width="100%" alt="Telemetry: contributions, streaks, repositories, stars and languages from the GitHub API, redrawn daily.">
