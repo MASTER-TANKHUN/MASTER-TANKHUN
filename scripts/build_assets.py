@@ -151,7 +151,7 @@ LOG = [(0.0, "+30°", "slewing"), (6.3, "+30°", "HELD"), (8.3, "-30°", "slewin
        (12.3, "  0°", "slewing"), (15.0, "  0°", "HELD")]
 HERO_ALT = ("Terminal session. echo $GREETING: sawasdee krub. whoami: MASTER T, builder in Thailand, UTC+07:00. "
             "I build things that think, move and render. Lately: " + "; ".join(t for _, t in LATELY) +
-            ". jobs: Kibo-RPC 7th (JAXA) running, SIIT Hackathon 2026 done: finalist, 100% accuracy on the live camera test. "
+            ". jobs: Kibo-RPC 7th (JAXA) running, SIIT Hackathon 2026 done: finalist, full marks (40/40) on the judges' live camera test. "
             "tail -f of the SunSeek turntable run: +30, -30 and 0 degrees, each held within 1 degree, "
             "settling in 6.3, 2.0 and 2.7 seconds.")
 
@@ -380,7 +380,7 @@ RECORD = [
     ("S", "high distinction", "NCSS Challenge 2024, Advanced",
      "international Python contest · Grok Academy with the University of Sydney", "2024"),
     ("A", "finalist · 40/40", "SIIT Hackathon 2026",
-     "round 1: #1 on the hidden test of 213 teams · finals: 100% accuracy on the live camera test · "
+     "round 1: #1 on the hidden test of 213 teams · finals: full marks (40/40) on the judges' live camera test · "
      "factory-style AOI with golden boards and few tricks, not novel enough for the top 3 · team อะไรนะ", "2026"),
     ("A", "gold ×2", "73rd Student Arts and Crafts Festival",
      "intermediate robot, grades 10–12, regional round: gold · web applications, grades 10–12: gold, "
