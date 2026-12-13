@@ -380,10 +380,8 @@ RECORD = [
     ("S", "high distinction", "NCSS Challenge 2024, Advanced",
      "international Python contest · Grok Academy with the University of Sydney", "2024"),
     ("A", "finalist · 40/40", "SIIT Hackathon 2026",
-     "SIITec × KMITL · PCB inspection with OWLv2 + OpenCV only · round 1: #1 on the hidden test of 213 teams · "
-     "finals: full marks on the live camera test · factory-style AOI with golden boards and a lean set of tricks "
-     "(paper-border white balance, per-region colour-cast fix): reliable, but not novel enough for the top 3 · "
-     "team อะไรนะ", "2026"),
+     "round 1: #1 on the hidden test of 213 teams · finals: full marks on the live camera test · "
+     "factory-style AOI with golden boards and few tricks, not novel enough for the top 3 · team อะไรนะ", "2026"),
     ("A", "gold ×2", "73rd Student Arts and Crafts Festival",
      "intermediate robot, grades 10–12, regional round: gold · web applications, grades 10–12: gold, "
      "2nd runner-up", "2025"),
